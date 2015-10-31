@@ -1,4 +1,4 @@
-First of all, before you start with using ErCox Framework, you should to know one important think about ErCox PHP Framework.
+First of all, before you start with using ErCox Framework, you should to know one important think about ErCox Framework.
 
 ## Important
 **ErCox Framework is a template of MVC architecture logic with included minimalistic additional of functionality**
