@@ -16,4 +16,4 @@ To prevent this, you can use virtual environment such as [Vagrant](https://www.v
 ### Installation
 
 The installation is easy, just download the master, extract to public directory and that is it.
-**You must to create virtual host for your site because the engine uses URLs to create the routes.**
+**If you use ErCox Framework locally, You must to create virtual host for your site because the engine uses URLs to create the routes.**
